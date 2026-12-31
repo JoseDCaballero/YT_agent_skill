@@ -1,0 +1,23 @@
+[
+ {
+  "video_subject": "El dragón que le tenía miedo a la oscuridad",
+  "video_script": "En lo alto de la montaña vivía el dragón más temido del reino. Los caballeros temblaban al oír su nombre. [pausa: 0.4s] Lo que nadie sabía es que, cada noche, el gran dragón dormía con tres velas encendidas. Y abrazado a un peluche de oveja. Una noche de tormenta, el viento apagó las tres velas. El dragón se quedó completamente a oscuras. Algo se movía en el fondo de la cueva. Era una luciérnaga diminuta, perdida y temblando de frío. El dragón la acercó a su pecho, y la cueva entera se iluminó con su pequeña luz. Desde esa noche, el dragón ya no necesita velas. Tiene una amiga que brilla. Y la oveja de peluche, por si acaso.",
+  "video_terms": [
+   "dragon",
+   "dark cave",
+   "candle light",
+   "firefly forest night",
+   "sunrise mountains"
+  ],
+  "video_aspect": "9:16",
+  "video_source": "pixabay",
+  "video_concat_mode": "sequential",
+  "video_clip_duration": 4,
+  "video_language": "es",
+  "bgm_type": "",
+  "bgm_volume": 0.0,
+  "subtitle_enabled": true,
+  "subtitle_position": "custom",
+  "custom_position": 70.0
+ }
+]

@@ -1,0 +1,26 @@
+MÚSICA POR ÁNIMO
+================
+
+Pon 3 a 5 canciones en cada carpeta (mp3, m4a, wav u ogg). El script elige una al azar por parte
+y evita repetir la misma dos veces seguidas. Más canciones = videos menos repetitivos.
+
+Dónde descargar gratis:
+  - Pixabay Music: https://pixabay.com/music/  (gratis, sin atribución)
+  - Biblioteca de audio de YouTube: YouTube Studio -> Biblioteca de audio
+    (filtra por "No se requiere atribución" para no tener que poner créditos)
+
+Qué buscar (en inglés encuentras más resultados):
+
+  calma     -> "calm ambient", "peaceful piano", "soft morning"
+  magia     -> "fantasy", "magical", "fairy tale", "enchanted"
+  aventura  -> "adventure", "journey", "exploration orchestral"
+  tension   -> "suspense", "tension", "dark ambient", "mystery"
+  epico     -> "epic cinematic", "heroic", "battle orchestral"
+  emotivo   -> "emotional piano", "sad", "touching", "sentimental"
+  alegre    -> "happy", "uplifting", "cheerful acoustic"
+  comico    -> "funny", "comedy", "quirky", "pizzicato", "cartoon"
+
+Consejos:
+  - Prefiere música SIN voz ni letra: compite con la narración.
+  - Para Shorts, canciones que arranquen rápido (sin intros largas de 10 s).
+  - ¿Quieres un ánimo nuevo? Crea otra carpeta (ej. "terror") y usa [música: terror] en tu historia.
