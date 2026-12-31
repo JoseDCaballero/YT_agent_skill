@@ -1,0 +1,3 @@
+- [Windows python command](windows-python-command.md) — use `python`, not `python3` (Store stub)
+- [MoneyPrinterTurbo setup](moneyprinterturbo-setup.md) — C:\MPT portable bundle, its python, pixabay/voice config, batch CLI
+- [Story Shorts pipeline](story-shorts-pipeline.md) — canal de historias propias, música por partes con musica_por_partes.py
